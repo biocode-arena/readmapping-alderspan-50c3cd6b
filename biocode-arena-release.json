@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "50c3cd6b242e695d3deb487bf7b8a31800f21639038f19453d9072c88825e003",
+  "bench": "readmapping",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.175.0",
+    "context": "none",
+    "development_id": "20261212T131914311142_readmapping_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "85afacbe1664fef248f2da72de0c13a94bf044943a97e965fe7837e3e7f4ee21",
+    "mode": "agent",
+    "model": "gpt-6.2-sol",
+    "prompt_sha256": "ebb4e9daffba90ff1962efd043aa10f9e12dcb5bd0ec9e16bd90240e3ad04034",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "AlderSpan"
+}
